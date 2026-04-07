@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+<!-- local_manifest for Custom Rom-->
+
+  <remote  name="Halcyon-Nuwa"
+           fetch="git@github.com:Halcyon-Nuwa/"
+           review="https://review.Halcyon-Nuwa.com/"
+           revision="17.0" />
+
+  <!-- device trees -->
+  <project path="device/xiaomi/nuwa" name="android_device_xiaomi_nuwa" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+  <project path="device/xiaomi/sm8550-common" name="android_device_xiaomi_sm8550-common" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+
+  <!-- hardware -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+
+  <!-- kernel trees -->
+  <project path="kernel/xiaomi/sm8550" name="android_kernel_xiaomi_sm8550" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+  <project path="kernel/xiaomi/sm8550-modules" name="android_kernel_xiaomi_sm8550-modules" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+  <project path="kernel/xiaomi/sm8550-devicetrees" name="android_kernel_xiaomi_sm8550-devicetrees" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+
+  <!-- proprietary_vendor trees -->
+  <project path="vendor/xiaomi/nuwa" name="proprietary_vendor_xiaomi_nuwa" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+  <project path="vendor/xiaomi/sm8550-common" name="proprietary_vendor_xiaomi_sm8550-common" groups="pdk-cw-fs,pdk-fs" revision="lineage-24.0" remote="Halcyon-Nuwa" />
+
+</manifest>
